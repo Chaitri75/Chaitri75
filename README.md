@@ -1,9 +1,7 @@
 ## Hi there 👋
 
-<h1 align="center">Hi 👋, I'm Chaitri Chakraborty</h1>
-<h3 align="center">A passionate Data Analyst/Data Scientist from India</h3>
-
-- 📫 How to reach me **cmbmrsd@gmail.com**
+<h1 align="left">I'm Chaitri Chakraborty</h1>
+<h3 align="left">A passionate Data Analyst/Data Scientist from India</h3>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
